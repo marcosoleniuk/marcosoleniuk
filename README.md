@@ -1,32 +1,32 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Marcos%20Oleniuk&fontColor=ebdbb2&fontAlign=50&fontAlignY=38&fontSize=58&desc=Software%20Developer%20%E2%80%A2%20Back-end%20%E2%80%A2%20IA%20Local&descAlignY=60&descSize=18&animation=twinkling&color=0:282828,50:3c3836,100:d79921" alt="Marcos Oleniuk" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Marcos%20Oleniuk&fontColor=ffffff&fontAlign=50&fontAlignY=38&fontSize=58&desc=Software%20Developer%20%E2%80%A2%20Back-end%20%E2%80%A2%20IA%20Local&descAlignY=60&descSize=18&animation=fadeIn&color=0:0d1117,45:5b21b6,100:0891b2" alt="Marcos Oleniuk" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=D79921&center=true&vCenter=true&width=760&lines=Desenvolvedor+de+software+%7C+Engenharia+de+Software;Java+%2B+Spring+Boot+%7C+React+%2B+TypeScript+%7C+PostgreSQL;Go+%7C+Python+%7C+Node.js+%7C+Docker+%7C+Linux;LLMs+locais%3A+llama.cpp%2C+quantiza%C3%A7%C3%A3o%2C+RAG+e+agentes;Aprendendo+Rust+%F0%9F%A6%80" alt="Animação de digitação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Desenvolvedor+de+software+%7C+Engenharia+de+Software;Java+%2B+Spring+Boot+%7C+React+%2B+TypeScript+%7C+PostgreSQL;Go+%7C+Python+%7C+Node.js+%7C+Docker+%7C+Linux;LLMs+locais%3A+llama.cpp%2C+quantiza%C3%A7%C3%A3o%2C+RAG+e+agentes;Aprendendo+Rust+%F0%9F%A6%80" alt="Animação de digitação" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marcos-oleniuk-65a408a8/"><img src="https://img.shields.io/badge/LinkedIn-458588?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:marcosoleniuklara@gmail.com"><img src="https://img.shields.io/badge/Email-D65D0E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.youtube.com/@marcosoleniuk"><img src="https://img.shields.io/badge/YouTube-CC241D?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.instagram.com/marcos.oleniuk"><img src="https://img.shields.io/badge/Instagram-B16286?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://wa.me/5544988099508"><img src="https://img.shields.io/badge/WhatsApp-689D6A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/marcos-oleniuk-65a408a8/"><img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" /></a>
+  <a href="mailto:marcosoleniuklara@gmail.com"><img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E" alt="Email" /></a>
+  <a href="https://www.youtube.com/@marcosoleniuk"><img src="https://img.shields.io/badge/YouTube-1A1B27?style=for-the-badge&logo=youtube&logoColor=FF5555" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/marcos.oleniuk"><img src="https://img.shields.io/badge/Instagram-1A1B27?style=for-the-badge&logo=instagram&logoColor=BB9AF7" alt="Instagram" /></a>
+  <a href="https://wa.me/5544988099508"><img src="https://img.shields.io/badge/WhatsApp-1A1B27?style=for-the-badge&logo=whatsapp&logoColor=9ECE6A" alt="WhatsApp" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=marcosoleniuk&label=Visualiza%C3%A7%C3%B5es&color=D79921&style=flat-square" alt="Visualizações do perfil" />
-  <img src="https://img.shields.io/github/followers/marcosoleniuk?label=Seguidores&style=flat-square&color=B57614&logo=github" alt="Seguidores" />
-  <img src="https://img.shields.io/badge/Brasil-PR-689D6A?style=flat-square" alt="Localização" />
-  <img src="https://img.shields.io/badge/Aberto%20a-colabora%C3%A7%C3%B5es-458588?style=flat-square" alt="Aberto a colaborações" />
+  <img src="https://komarev.com/ghpvc/?username=marcosoleniuk&label=Visualiza%C3%A7%C3%B5es&color=7AA2F7&style=flat-square" alt="Visualizações do perfil" />
+  <img src="https://img.shields.io/github/followers/marcosoleniuk?label=Seguidores&style=flat-square&color=BB9AF7&logo=github" alt="Seguidores" />
+  <img src="https://img.shields.io/badge/Brasil-PR-0891B2?style=flat-square" alt="Localização" />
+  <img src="https://img.shields.io/badge/Aberto%20a-colabora%C3%A7%C3%B5es-5B21B6?style=flat-square" alt="Aberto a colaborações" />
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/0-profile-details.svg" alt="Resumo do perfil" />
+<img align="right" width="380" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Resumo do perfil" />
 
 Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Trabalho no ciclo completo das aplicações: entendo o problema, defino a solução e cuido da implementação, da depuração e da manutenção em produção.
 
@@ -96,7 +96,7 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
     <td align="center"><b>Dados</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="PostgreSQL, Redis" />
-      <img src="https://img.shields.io/badge/Oracle-3C3836?style=for-the-badge" alt="Oracle" />
+      <img src="https://img.shields.io/badge/Oracle-1A1B27?style=for-the-badge" alt="Oracle" />
     </td>
   </tr>
   <tr>
@@ -106,11 +106,11 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
   <tr>
     <td align="center"><b>IA</b></td>
     <td>
-      <img src="https://img.shields.io/badge/llama.cpp-3C3836?style=for-the-badge" alt="llama.cpp" />
+      <img src="https://img.shields.io/badge/llama.cpp-1A1B27?style=for-the-badge" alt="llama.cpp" />
       <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
       <img src="https://img.shields.io/badge/ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="ROCm" />
-      <img src="https://img.shields.io/badge/Hugging%20Face-D79921?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-      <img src="https://img.shields.io/badge/Ollama-282828?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/Ollama-1A1B27?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
     </td>
   </tr>
   <tr>
@@ -126,22 +126,27 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot">Encurtador de Links</a></h3>
-      <p>API back-end para encurtamento e gerenciamento de links, com redirecionamento e persistência.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/github/last-commit/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot?style=flat-square&label=%C3%BAltimo%20commit&color=3C3836" alt="Último commit" />
-      <img src="https://img.shields.io/github/stars/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot?style=flat-square&color=D79921" alt="Stars" />
-    </td>
-    <td width="50%" valign="top">
       <h3>💬 <a href="https://github.com/marcosoleniuk/api-bot-whats-golang">API Bot WhatsApp</a></h3>
       <p>API REST em Go para gerenciar múltiplas sessões do WhatsApp, isoladas por <code>SESSIONKEY</code>, com QR Code automático, envio de mídia, enquetes e eventos, histórico paginado, webhooks com log de entrega e eventos em tempo real via WebSocket.</p>
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/github/last-commit/marcosoleniuk/api-bot-whats-golang?style=flat-square&label=%C3%BAltimo%20commit&color=3C3836" alt="Último commit" />
-      <img src="https://img.shields.io/github/stars/marcosoleniuk/api-bot-whats-golang?style=flat-square&color=D79921" alt="Stars" />
+      <img src="https://img.shields.io/github/last-commit/marcosoleniuk/api-bot-whats-golang?style=flat-square&label=%C3%BAltimo%20commit&color=1A1B27" alt="Último commit" />
+      <img src="https://img.shields.io/github/stars/marcosoleniuk/api-bot-whats-golang?style=flat-square&color=BB9AF7" alt="Stars" />
+    </td>
+    <td width="50%" valign="top">
+      <!--
+        Coloque aqui um segundo projeto público. Modelo:
+        <h3>🧩 <a href="https://github.com/marcosoleniuk/NOME-DO-REPO">Nome do projeto</a></h3>
+        <p>Descrição curta: o problema que resolve e como.</p>
+        <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/github/last-commit/marcosoleniuk/NOME-DO-REPO?style=flat-square&label=%C3%BAltimo%20commit&color=1A1B27" alt="Último commit" />
+        <img src="https://img.shields.io/github/stars/marcosoleniuk/NOME-DO-REPO?style=flat-square&color=BB9AF7" alt="Stars" />
+      -->
+      <h3>🚧 Em breve</h3>
+      <p>Projetos com <b>Rust</b> e <b>IA local</b> (inferência com llama.cpp, RAG e agentes) estão a caminho.</p>
+      <a href="https://github.com/marcosoleniuk?tab=repositories"><img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-1A1B27?style=flat-square&logo=github&logoColor=white" alt="Ver repositórios" /></a>
     </td>
   </tr>
 </table>
@@ -151,17 +156,17 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/3-stats.svg" alt="Estatísticas" />
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Linguagens com mais commits" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens com mais commits" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/1-repos-per-language.svg" alt="Repositórios por linguagem" />
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/4-productive-time.svg" alt="Horário mais produtivo" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositórios por linguagem" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Horário mais produtivo" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=marcosoleniuk&theme=gruvbox&locale=pt_BR&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Sequência de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=marcosoleniuk&theme=tokyonight&locale=pt_BR&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Sequência de contribuições" />
 </p>
 
 ---
@@ -189,5 +194,5 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:282828,50:3c3836,100:d79921" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0d1117,45:5b21b6,100:0891b2" alt="" />
 </p>

@@ -1,10 +1,10 @@
-<!-- BANNER -->
+<!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Marcos%20Oleniuk&fontColor=ebdbb2&fontAlign=50&fontAlignY=38&fontSize=56&desc=Software%20Developer%20%E2%80%A2%20Back-end%20%E2%80%A2%20IA%20Local&descAlignY=58&descSize=18&animation=twinkling&color=0:282828,50:3c3836,100:d79921" alt="Marcos Oleniuk" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Marcos%20Oleniuk&fontColor=ebdbb2&fontAlign=50&fontAlignY=38&fontSize=58&desc=Software%20Developer%20%E2%80%A2%20Back-end%20%E2%80%A2%20IA%20Local&descAlignY=60&descSize=18&animation=twinkling&color=0:282828,50:3c3836,100:d79921" alt="Marcos Oleniuk" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=D79921&center=true&vCenter=true&width=720&lines=Desenvolvedor+de+software+%7C+Engenharia+de+Software;Java+%2B+Spring+Boot+%7C+React+%2B+TypeScript+%7C+PostgreSQL;Go+%7C+Python+%7C+Node.js+%7C+Docker+%7C+Linux;Aprendendo+Rust+%F0%9F%A6%80;LLMs+locais%3A+llama.cpp%2C+quantiza%C3%A7%C3%A3o%2C+RAG+e+agentes" alt="Animação de digitação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=D79921&center=true&vCenter=true&width=760&lines=Desenvolvedor+de+software+%7C+Engenharia+de+Software;Java+%2B+Spring+Boot+%7C+React+%2B+TypeScript+%7C+PostgreSQL;Go+%7C+Python+%7C+Node.js+%7C+Docker+%7C+Linux;LLMs+locais%3A+llama.cpp%2C+quantiza%C3%A7%C3%A3o%2C+RAG+e+agentes;Aprendendo+Rust+%F0%9F%A6%80" alt="Animação de digitação" />
 </p>
 
 <p align="center">
@@ -16,21 +16,64 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=marcosoleniuk&label=Visualiza%C3%A7%C3%B5es&color=D79921&style=flat" alt="Visualizações do perfil" />
-  <img src="https://img.shields.io/github/followers/marcosoleniuk?label=Seguidores&style=flat&color=B57614" alt="Seguidores" />
+  <img src="https://komarev.com/ghpvc/?username=marcosoleniuk&label=Visualiza%C3%A7%C3%B5es&color=D79921&style=flat-square" alt="Visualizações do perfil" />
+  <img src="https://img.shields.io/github/followers/marcosoleniuk?label=Seguidores&style=flat-square&color=B57614&logo=github" alt="Seguidores" />
+  <img src="https://img.shields.io/badge/Brasil-PR-689D6A?style=flat-square" alt="Localização" />
+  <img src="https://img.shields.io/badge/Aberto%20a-colabora%C3%A7%C3%B5es-458588?style=flat-square" alt="Aberto a colaborações" />
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. No dia a dia trabalho no ciclo completo de aplicações: levantamento de requisitos, definição da solução, implementação, depuração e manutenção em produção.
+<img align="right" width="380" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/0-profile-details.svg" alt="Resumo do perfil" />
 
-- 🔧 **Foco principal:** back-end com **Java + Spring Boot** e **PostgreSQL**, front-end com **React + TypeScript**
-- 🧠 **Interesse forte em IA:** LLMs, inferência local, quantização, fine-tuning, RAG e agentes autônomos
-- 🖥️ **Infra para IA:** GPUs NVIDIA (CUDA) e AMD (ROCm), `llama.cpp`, Docker e Linux
+Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Trabalho no ciclo completo das aplicações: entendo o problema, defino a solução e cuido da implementação, da depuração e da manutenção em produção.
+
+- 🔧 **Back-end:** Java + Spring Boot, Go, Node.js e PostgreSQL
+- 🎨 **Front-end:** React + TypeScript
+- 🧠 **IA:** LLMs, inferência local, quantização, fine-tuning, RAG e agentes autônomos
+- 🖥️ **Infra:** Docker, Linux, GPUs NVIDIA (CUDA) e AMD (ROCm)
 - 🦀 **Aprendendo agora:** Rust
-- 🏗️ **Gosto de discutir:** arquitetura de software, performance e engenharia de sistemas
+- 💬 **Pode me chamar para falar de:** arquitetura de software, performance, APIs e IA rodando local
+
+<br clear="right" />
+
+---
+
+## 🔭 No que estou focado
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🏗️ Back-end & Arquitetura</h3>
+      <ul>
+        <li>APIs REST com Spring Boot</li>
+        <li>Modelagem e otimização em PostgreSQL</li>
+        <li>Serviços concorrentes em Go</li>
+        <li>Testes, observabilidade e deploy com Docker</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🤖 IA Local</h3>
+      <ul>
+        <li>Inferência com <code>llama.cpp</code> em CUDA e ROCm</li>
+        <li>Quantização (GGUF) e tuning de desempenho</li>
+        <li>RAG e agentes com LLMs self-hosted</li>
+        <li>Infraestrutura para servir modelos</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🦀 Rust</h3>
+      <ul>
+        <li>Ownership, borrowing e lifetimes</li>
+        <li>APIs assíncronas com Tokio</li>
+        <li>Ferramentas de linha de comando</li>
+        <li>Performance sem abrir mão de segurança</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -38,23 +81,27 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. No 
 
 <table align="center">
   <tr>
+    <td align="center"><b>Linguagens</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,go,py,ts,js,rust&theme=dark" alt="Java, Go, Python, TypeScript, JavaScript, Rust" /></td>
+  </tr>
+  <tr>
     <td align="center"><b>Back-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,go,py,nodejs,rust&theme=dark" alt="Java, Spring, Go, Python, Node.js, Rust" /></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,nodejs,maven,gradle&theme=dark" alt="Spring, Node.js, Maven, Gradle" /></td>
   </tr>
   <tr>
     <td align="center"><b>Front-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,ts,js,html,css&theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind&theme=dark" alt="React, Vite, HTML, CSS, Tailwind" /></td>
   </tr>
   <tr>
     <td align="center"><b>Dados</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Oracle-3C3836?style=for-the-badge" alt="Oracle" height="48" />
+      <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="PostgreSQL, Redis" />
+      <img src="https://img.shields.io/badge/Oracle-3C3836?style=for-the-badge" alt="Oracle" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Infra & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,linux,git,github,idea,vscode&theme=dark" alt="Docker, Linux, Git, GitHub, IntelliJ, VS Code" /></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,nginx,git,github,githubactions&theme=dark" alt="Docker, Linux, Ubuntu, Nginx, Git, GitHub, GitHub Actions" /></td>
   </tr>
   <tr>
     <td align="center"><b>IA</b></td>
@@ -63,7 +110,12 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. No 
       <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
       <img src="https://img.shields.io/badge/ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="ROCm" />
       <img src="https://img.shields.io/badge/Hugging%20Face-D79921?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/Ollama-282828?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
     </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=idea,vscode,postman,bash&theme=dark" alt="IntelliJ, VS Code, Postman, Bash" /></td>
   </tr>
 </table>
 
@@ -71,27 +123,53 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. No 
 
 ## 📌 Projetos em destaque
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔗 <a href="https://github.com/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot">Encurtador de Links</a></h3>
+      <p>API back-end para encurtamento e gerenciamento de links, com redirecionamento e persistência.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/github/last-commit/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot?style=flat-square&label=%C3%BAltimo%20commit&color=3C3836" alt="Último commit" />
+      <img src="https://img.shields.io/github/stars/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot?style=flat-square&color=D79921" alt="Stars" />
+    </td>
+    <td width="50%" valign="top">
+      <!--
+        Coloque aqui um segundo projeto público. Modelo:
+        <h3>🧩 <a href="https://github.com/marcosoleniuk/NOME-DO-REPO">Nome do projeto</a></h3>
+        <p>Descrição curta: o problema que resolve e como.</p>
+        <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/github/last-commit/marcosoleniuk/NOME-DO-REPO?style=flat-square&label=%C3%BAltimo%20commit&color=3C3836" alt="Último commit" />
+        <img src="https://img.shields.io/github/stars/marcosoleniuk/NOME-DO-REPO?style=flat-square&color=D79921" alt="Stars" />
+      -->
+      <h3>🚧 Em breve</h3>
+      <p>Projetos com <b>Rust</b> e <b>IA local</b> (inferência com llama.cpp, RAG e agentes) estão a caminho.</p>
+      <a href="https://github.com/marcosoleniuk?tab=repositories"><img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-3C3836?style=flat-square&logo=github&logoColor=white" alt="Ver repositórios" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 Estatísticas
+
 <p align="center">
-  <a href="https://github.com/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=marcosoleniuk&repo=Back-end-Encurtador-de-Links-Java-Spring-Boot&theme=gruvbox" alt="Encurtador de Links — Java + Spring Boot" />
-  </a>
-  <a href="https://github.com/marcosoleniuk/whatsapp-bot-go">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=marcosoleniuk&repo=whatsapp-bot-go&theme=gruvbox" alt="WhatsApp Bot em Go" />
-  </a>
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/3-stats.svg" alt="Estatísticas" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Linguagens com mais commits" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/1-repos-per-language.svg" alt="Repositórios por linguagem" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/4-productive-time.svg" alt="Horário mais produtivo" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=marcosoleniuk&theme=gruvbox&locale=pt_BR&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Sequência de contribuições" />
 </p>
 
 ---
 
-## 📊 GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=marcosoleniuk&show_icons=true&theme=gruvbox&include_all_commits=true&count_private=true&custom_title=Estat%C3%ADsticas" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=marcosoleniuk&layout=compact&theme=gruvbox&langs_count=8&custom_title=Linguagens" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marcosoleniuk&radius=16&theme=gruvbox&area=true&hide_border=true&custom_title=Atividade" alt="Gráfico de atividade" />
-</p>
+## 🐍 Contribuições
 
 <p align="center">
   <picture>
@@ -99,6 +177,19 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. No 
     <img src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/output/github-contribution-grid-snake.svg" alt="Cobrinha comendo as contribuições" />
   </picture>
 </p>
+
+---
+
+<details>
+  <summary><b>⚙️ Como eu trabalho</b></summary>
+  <br />
+
+  - Entender o problema e os requisitos antes de escolher a tecnologia
+  - Código legível e testado vale mais que código "esperto"
+  - Medir antes de otimizar: logs, métricas e profiling
+  - Segurança e tratamento de erros desde o início, não no fim
+  - Documentar decisões para quem vier depois (inclusive eu mesmo)
+</details>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:282828,50:3c3836,100:d79921" alt="" />

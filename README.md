@@ -26,7 +26,7 @@
 
 ## 👨‍💻 Sobre mim
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/0-profile-details.svg" alt="Resumo do perfil" />
+<img align="right" width="380" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/0-profile-details.svg" alt="Resumo do perfil" />
 
 Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Trabalho no ciclo completo das aplicações: entendo o problema, defino a solução e cuido da implementação, da depuração e da manutenção em produção.
 
@@ -154,13 +154,13 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/3-stats.svg" alt="Estatísticas" />
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Linguagens com mais commits" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/3-stats.svg" alt="Estatísticas" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Linguagens com mais commits" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/1-repos-per-language.svg" alt="Repositórios por linguagem" />
-  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/main/profile-summary-card-output/gruvbox/4-productive-time.svg" alt="Horário mais produtivo" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/1-repos-per-language.svg" alt="Repositórios por linguagem" />
+  <img height="165" src="https://raw.githubusercontent.com/marcosoleniuk/marcosoleniuk/master/profile-summary-card-output/gruvbox/4-productive-time.svg" alt="Horário mais produtivo" />
 </p>
 
 <p align="center">

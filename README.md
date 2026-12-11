@@ -134,17 +134,14 @@ Sou **desenvolvedor de software** e **estudante de Engenharia de Software**. Tra
       <img src="https://img.shields.io/github/stars/marcosoleniuk/Back-end-Encurtador-de-Links-Java-Spring-Boot?style=flat-square&color=D79921" alt="Stars" />
     </td>
     <td width="50%" valign="top">
-      <!--
-        Coloque aqui um segundo projeto público. Modelo:
-        <h3>🧩 <a href="https://github.com/marcosoleniuk/NOME-DO-REPO">Nome do projeto</a></h3>
-        <p>Descrição curta: o problema que resolve e como.</p>
-        <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-        <img src="https://img.shields.io/github/last-commit/marcosoleniuk/NOME-DO-REPO?style=flat-square&label=%C3%BAltimo%20commit&color=3C3836" alt="Último commit" />
-        <img src="https://img.shields.io/github/stars/marcosoleniuk/NOME-DO-REPO?style=flat-square&color=D79921" alt="Stars" />
-      -->
-      <h3>🚧 Em breve</h3>
-      <p>Projetos com <b>Rust</b> e <b>IA local</b> (inferência com llama.cpp, RAG e agentes) estão a caminho.</p>
-      <a href="https://github.com/marcosoleniuk?tab=repositories"><img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-3C3836?style=flat-square&logo=github&logoColor=white" alt="Ver repositórios" /></a>
+      <h3>💬 <a href="https://github.com/marcosoleniuk/api-bot-whats-golang">API Bot WhatsApp</a></h3>
+      <p>API REST em Go para gerenciar múltiplas sessões do WhatsApp, isoladas por <code>SESSIONKEY</code>, com QR Code automático, envio de mídia, enquetes e eventos, histórico paginado, webhooks com log de entrega e eventos em tempo real via WebSocket.</p>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/github/last-commit/marcosoleniuk/api-bot-whats-golang?style=flat-square&label=%C3%BAltimo%20commit&color=3C3836" alt="Último commit" />
+      <img src="https://img.shields.io/github/stars/marcosoleniuk/api-bot-whats-golang?style=flat-square&color=D79921" alt="Stars" />
     </td>
   </tr>
 </table>
